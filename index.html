@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bicycle Station — Brooklyn repair desk</title>
+  <meta name="description" content="An independent concept for Bicycle Station in Fort Greene. Make a repair note, call the shop, and find directions.">
+  <meta name="theme-color" content="#eae5d6">
+  <meta property="og:title" content="Bicycle Station — Brooklyn repair desk">
+  <meta property="og:description" content="Name what’s happening with your bike and get ready to call the shop.">
+  <meta property="og:image" content="https://parthawe.github.io/bicycle-station-concept/assets/bike.jpg">
+  <meta property="og:image:width" content="1100">
+  <meta property="og:image:height" content="660">
+  <meta property="og:image:alt" content="An orange commuter bicycle rendered against a dark blue studio backdrop.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="repair.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to repair desk</a>
+  <header class="top frame">
+    <div class="site-name">
+      <a class="identity" href="./"><span class="wheel" aria-hidden="true"></span>Bicycle Station</a>
+      <a class="concept" href="#credit">Independent concept</a>
+    </div>
+    <nav aria-label="Main navigation">
+      <a href="#repair">Repairs</a>
+      <a href="#visit">Hours &amp; directions</a>
+      <a href="tel:+17186380300">Call the shop <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main" class="frame">
+    <section class="opening" aria-labelledby="title">
+      <div>
+        <p class="address-line">Park &amp; Adelphi <span>·</span> Fort Greene, Brooklyn</p>
+        <h1 id="title">Bike repair.<br>Right here.</h1>
+      </div>
+      <div class="intro">
+        <p>Tune-ups, repairs and restorations at 171 Park Avenue. Start with what you’re noticing, then call the shop.</p>
+        <a href="https://www.bicyclestationbrooklyn.com/services.html">See official repair services <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section id="repair" class="bench" aria-labelledby="repair-title">
+      <div class="ticket">
+        <h2 id="repair-title">What feels off?</h2>
+        <div class="choices" role="group" aria-label="Bike symptoms" hidden>
+          <button type="button" data-area="brakes" aria-pressed="true">Brakes</button>
+          <button type="button" data-area="gears" aria-pressed="false">Shifting</button>
+          <button type="button" data-area="wheels" aria-pressed="false">Wheels</button>
+          <button type="button" data-area="tune" aria-pressed="false">Tune-up</button>
+        </div>
+        <div class="note" aria-live="polite" aria-atomic="true">
+          <h3 id="area-title">Brakes</h3>
+          <p id="area-note">Tell the mechanic when you notice the change and whether it’s at the front, the back, or both.</p>
+          <p id="call-note" class="call-note">“My brakes feel different. Can I bring the bike in for a check?”</p>
+        </div>
+        <a class="call" href="tel:+17186380300">Call (718) 638-0300 <span aria-hidden="true">↗</span></a>
+        <noscript><p>For shifting, wheels or a tune-up, see the <a href="https://www.bicyclestationbrooklyn.com/services.html">official repair services</a>.</p></noscript>
+      </div>
+      <figure class="figure">
+        <div class="graphic">
+          <img class="still" src="assets/bike.jpg" width="1100" height="660" alt="Illustrative side view of an orange commuter bicycle, showing its brakes, drivetrain and wheels.">
+          <span class="part-label" aria-hidden="true" hidden></span>
+        </div>
+        <figcaption>
+          <span>Illustrative commuter bike</span>
+          <details class="explorer" hidden>
+            <summary>Inspect bike in 3D</summary>
+            <p class="model-status" role="status"></p>
+            <canvas hidden aria-label="Illustrative 3D bicycle"></canvas>
+            <div class="turn" role="group" aria-label="Turn bicycle" hidden>
+              <button type="button" data-turn="-1">Turn left</button>
+              <button type="button" data-turn="1">Turn right</button>
+            </div>
+          </details>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="visit" class="visit" aria-labelledby="visit-title">
+      <h2 id="visit-title">Park &amp; Adelphi</h2>
+      <div>
+        <address>171 Park Avenue<br>Brooklyn, NY 11205</address>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Bicycle+Station+171+Park+Avenue+Brooklyn+NY+11205">Get directions <span aria-hidden="true">↗</span></a>
+      </div>
+      <div>
+        <p>Tue–Sat 11 am–6 pm<br>Sun 11 am–4 pm</p>
+        <a href="tel:+17186380300">Call to confirm hours</a>
+      </div>
+    </section>
+  </main>
+  <footer class="frame footer" id="credit">
+    <p>Independent website concept by Parth Pawar</p>
+    <nav aria-label="Official shop links">
+      <a href="https://www.bicyclestationbrooklyn.com/">Official site</a>
+      <a href="https://www.bicyclestationbrooklyn.com/about.html">About the shop</a>
+      <a href="https://www.bicyclestationbrooklyn.com/brands.html">Bikes &amp; brands</a>
+    </nav>
+  </footer>
+</body>
+</html>
