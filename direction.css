@@ -1,0 +1,60 @@
+:root {
+  --paper: #f5f3eb;
+  --ink: #211d19;
+  --muted: #57504a;
+  --rule: #9e9184;
+  --ticket: #ede8dc;
+  --orange: #9f281a;
+  --blue: #335db0;
+  --white: #fffaf0;
+  --brick: #9f281a;
+  --frame: min(1230px, calc(100% - clamp(28px, 8vw, 112px)));
+}
+.top { border-width: 1px; min-height: 61px; }
+.identity { text-transform: uppercase; font-size: .9rem; letter-spacing: .015em; }
+.wheel { width: 18px; height: 18px; }
+.shopfront {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  margin-top: clamp(.85rem, 3vw, 2.6rem);
+  border: 2px solid var(--ink);
+  scroll-margin-top: .65rem;
+}
+.shop-sign {
+  padding: clamp(1.15rem, 3vw, 2.35rem);
+  background: var(--brick);
+  color: var(--white);
+}
+.shop-sign h1 { margin: .75rem 0 .85rem -.05em; font-size: clamp(3rem, 7vw, 7rem); line-height: .85; letter-spacing: -.074em; }
+.shop-sign p { font-weight: 770; }
+.shop-sign > p:first-child { font: 700 .75rem/1.4 ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; }
+.shop-info { padding: clamp(1rem, 2.95vw, 2.2rem); }
+.shop-info h2 { font-size: clamp(1.4rem, 2.6vw, 2.65rem); letter-spacing: -.055em; line-height: 1; margin-bottom: .7rem; }
+.shop-hours { display: grid; grid-template-columns: auto auto; justify-content: start; gap: .2rem 1.1rem; margin-top: .75rem; font-size: .9rem; }
+.visit-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem .9rem; margin-top: .75rem; }
+.visit-actions > a { display: inline-flex; align-items: center; gap: .3rem; min-height: var(--touch); font-size: .84rem; font-weight: 750; }
+.hours-note { color: var(--muted); font-size: .78rem; margin-top: .5rem; }
+.repair-head { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .3rem 1rem; margin-block: clamp(1.45rem, 4vw, 3.75rem) .55rem; }
+.repair-head h2 { font-size: clamp(1.55rem, 3.65vw, 3.6rem); line-height: 1; letter-spacing: -.06em; }
+.repair-head a { display: inline-flex; align-items: center; gap: .25rem; min-height: var(--touch); color: var(--orange); font-size: .85rem; font-weight: 780; }
+.bench { grid-template-columns: minmax(270px, .78fr) minmax(0, 1.22fr); }
+.ticket { background: var(--ticket); }
+.repair-question { font-weight: 780; max-width: 36ch; }
+.figure { background: #17243d; }
+.figure :focus-visible { outline-color: #fdcb82; }
+.part-label { background: #17243d; }
+.part-label[data-area="brakes"]::after,
+.part-label[data-area="gears"]::after,
+.part-label[data-area="wheels"]::after { background: #fdcb82; }
+.footer { margin-top: 1.25rem; border-top: 1px solid var(--rule); }
+@media (max-width: 700px) {
+  .shopfront, .bench { grid-template-columns: 1fr; }
+  .shop-sign { padding-top: .9rem; padding-bottom: .9rem; }
+  .shop-sign h1 { font-size: clamp(2.5rem, 9vw, 4rem); margin-block: .35rem .4rem; }
+  .shop-sign h1 br { display: none; }
+  .shop-sign h1 br::after { content: " "; }
+  .shop-info { padding: .8rem .9rem; }
+  .shop-info h2 { margin-bottom: .35rem; }
+  .shop-hours { margin-top: .4rem; }
+  .visit-actions { margin-top: .45rem; }
+}

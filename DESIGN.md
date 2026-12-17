@@ -22,3 +22,7 @@ A rider with a bike problem needs language for a call and a clear way to reach t
 | Control size | 44 px minimum height |
 
 The desktop work slip and figure share one frame. Below 760 px they stack with the repair choices and phone ahead of the model. Pressed choices use filled ink and `aria-pressed`. Live text describes the selected area. The illustration stays in place if WebGL fails. There is no automatic rotation. The model turns only on command. The official services and phone links are available without JavaScript.
+
+## Alternate review direction
+
+The address, hours, call and directions sit at the top in a two-column shop sign on desktop and a single stack below 700 px. The repair guide follows a direct official Services link. The design uses cream `#f5f3eb`, ink `#211d19` and brick `#9f281a`. The original model and the text prompts retain their controls, pressed states and fallback.

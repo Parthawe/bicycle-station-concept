@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bicycle Station — Brooklyn repair desk</title>
+  <title>Bicycle Station — Park &amp; Adelphi</title>
   <meta name="description" content="An independent concept for Bicycle Station in Fort Greene. Make a repair note, call the shop, and find directions.">
   <meta name="theme-color" content="#eae5d6">
   <meta property="og:title" content="Bicycle Station — Brooklyn repair desk">
@@ -14,6 +14,7 @@
   <meta property="og:image:alt" content="An orange commuter bicycle rendered against a dark blue studio backdrop.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="direction.css">
   <script type="module" src="repair.js"></script>
 </head>
 <body>
@@ -30,20 +31,31 @@
     </nav>
   </header>
   <main id="main" class="frame">
-    <section class="opening" aria-labelledby="title">
-      <div>
-        <p class="address-line">Park &amp; Adelphi <span>·</span> Fort Greene, Brooklyn</p>
-        <h1 id="title">Bike repair.<br>Right here.</h1>
+    <section id="visit" class="shopfront" aria-labelledby="title">
+      <div class="shop-sign">
+        <p>Fort Greene · Brooklyn</p>
+        <h1 id="title">Bicycle<br> Station</h1>
+        <p>Tune-ups, repairs &amp; restorations</p>
       </div>
-      <div class="intro">
-        <p>Tune-ups, repairs and restorations at 171 Park Avenue. Start with what you’re noticing, then call the shop.</p>
-        <a href="https://www.bicyclestationbrooklyn.com/services.html">See official repair services <span aria-hidden="true">↗</span></a>
+      <div class="shop-info">
+        <h2>Plan your visit</h2>
+        <address>171 Park Avenue<br>Brooklyn, NY 11205</address>
+        <p class="shop-hours"><span>Tue–Sat</span><strong>11 am–6 pm</strong><span>Sunday</span><strong>11 am–4 pm</strong></p>
+        <div class="visit-actions">
+          <a class="call" href="tel:+17186380300">Call (718) 638-0300 <span aria-hidden="true">↗</span></a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Bicycle+Station+171+Park+Avenue+Brooklyn+NY+11205">Get directions <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="hours-note">Hours can vary. Call to confirm.</p>
       </div>
     </section>
 
+    <div class="repair-head">
+      <h2 id="repair-title">What are you bringing in?</h2>
+      <a href="https://www.bicyclestationbrooklyn.com/services.html">See official repair services <span aria-hidden="true">↗</span></a>
+    </div>
     <section id="repair" class="bench" aria-labelledby="repair-title">
       <div class="ticket">
-        <h2 id="repair-title">What feels off?</h2>
+        <p class="repair-question">Choose what you’re noticing to get a prompt for your call.</p>
         <div class="choices" role="group" aria-label="Bike symptoms" hidden>
           <button type="button" data-area="brakes" aria-pressed="true">Brakes</button>
           <button type="button" data-area="gears" aria-pressed="false">Shifting</button>
@@ -55,7 +67,7 @@
           <p id="area-note">Tell the mechanic when you notice the change and whether it’s at the front, the back, or both.</p>
           <p id="call-note" class="call-note">“My brakes feel different. Can I bring the bike in for a check?”</p>
         </div>
-        <a class="call" href="tel:+17186380300">Call (718) 638-0300 <span aria-hidden="true">↗</span></a>
+        <a class="call repair-call" href="tel:+17186380300">Call the shop <span aria-hidden="true">↗</span></a>
         <noscript><p>For shifting, wheels or a tune-up, see the <a href="https://www.bicyclestationbrooklyn.com/services.html">official repair services</a>.</p></noscript>
       </div>
       <figure class="figure">
@@ -78,17 +90,6 @@
       </figure>
     </section>
 
-    <section id="visit" class="visit" aria-labelledby="visit-title">
-      <h2 id="visit-title">Park &amp; Adelphi</h2>
-      <div>
-        <address>171 Park Avenue<br>Brooklyn, NY 11205</address>
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=Bicycle+Station+171+Park+Avenue+Brooklyn+NY+11205">Get directions <span aria-hidden="true">↗</span></a>
-      </div>
-      <div>
-        <p>Tue–Sat 11 am–6 pm<br>Sun 11 am–4 pm</p>
-        <a href="tel:+17186380300">Call to confirm hours</a>
-      </div>
-    </section>
   </main>
   <footer class="frame footer" id="credit">
     <p>Independent website concept by Parth Pawar</p>
